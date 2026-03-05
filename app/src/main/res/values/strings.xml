@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">QuakeTrack</string>
+    <string name="title_activity_maps">Quake Location Map</string>
+</resources>
